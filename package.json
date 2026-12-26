@@ -1,0 +1,57 @@
+{
+  "name": "onetapsave-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% local MCP server for Claude Code, Cursor & Codex: zero-reencode MP4 tx3g soft-subtitle muxing (no FFmpeg), bilingual SRT/VTT/ASS/TTML merge, Obsidian transcripts & viral breakdown prompts, lossless JPEG EXIF/GPS scrubber, HTML-to-Markdown & social media formatter.",
+  "type": "module",
+  "bin": {
+    "onetapsave-mcp": "./bin/onetapsave-mcp.js"
+  },
+  "main": "./src/mcp-server.js",
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "SKILL.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node ./bin/onetapsave-mcp.js",
+    "test": "node --test",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "agent-skill",
+    "claude-skill",
+    "claude-code",
+    "cursor",
+    "codex",
+    "mp4",
+    "tx3g",
+    "subtitles",
+    "bilingual-subtitles",
+    "no-ffmpeg",
+    "exif",
+    "privacy",
+    "markdown",
+    "social-media",
+    "onetapsave",
+    "zero-dependency",
+    "local-first"
+  ],
+  "author": "OneTap Save <support@onetapsave.com> (https://onetapsave.com)",
+  "license": "MIT",
+  "homepage": "https://onetapsave.com/tools/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/onetapsave/onetapsave-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/onetapsave/onetapsave-mcp/issues"
+  }
+}
