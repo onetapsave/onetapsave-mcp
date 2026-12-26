@@ -107,7 +107,8 @@ This repository ships a ready-to-use [`SKILL.md`](./SKILL.md) (`onetapsave-local
 
 - **免安装 FFmpeg / Python / WASM，免注册、免 API Key、0 KB 上传**；
 - 一条命令接入 **Claude Code / Cursor / Codex / Windsurf**：`claude mcp add onetapsave -- npx -y onetapsave-mcp`；
-- 内置 **8 个本地工具 + 2 个 MCP Prompt + `SKILL.md`**：零转码 MP4 `tx3g` 软字幕封装、双语字幕合并与时间轴平移、Obsidian/Notion 带时间戳文稿与 7 维爆款拆解、照片 EXIF/GPS 查验与无损抹除、HTML 转 Markdown、以及微信公众号/小红书/知乎/X 推文串本地排版。
+- 内置 **8 个本地工具 + 2 个 MCP Prompt + `SKILL.md`**：零转码 MP4 `tx3g` 软字幕封装、双语字幕合并与时间轴平移、Obsidian/Notion 带时间戳文稿与 7 维爆款拆解、照片 EXIF/GPS 查验与无损抹除、HTML 转 Markdown、以及微信公众号/小红书/知乎/X 推文串本地排版；
+- **可选扩展（公开网页归档与字幕提取）**：如果工作流还需要直接从公开网页链接提取素材或字幕，可搭配 **[一键存桌面端](https://onetapsave.com/zh/)**（内置本机 MCP，$0 云端费用）或 **[Hosted MCP / OpenAPI](https://onetapsave.com/platform/docs.html)**（仅面向个人、授权及公开可访问内容，不绕过 DRM 或付费墙）。
 
 ## Related Projects by OneTap Save
 - **Browser Extension (Chrome / Edge / Firefox) & Desktop App**: [onetapsave.com](https://onetapsave.com)
